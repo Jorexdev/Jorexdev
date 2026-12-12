@@ -3,7 +3,7 @@
   <rect x="21" y="92" width="230" height="156" rx="6" fill="#a9b48d" filter="url(#sh)"/>
   <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -34;0 -34;0 0" keyTimes="0;.3;.7;1" dur="5s" repeatCount="indefinite"/>
     <rect x="38" y="96" width="196" height="120" rx="3" fill="#fbfaf4"/>
-    <text x="54" y="120" class="m5" font-size="9" fill="#606C38" text-anchor="start" letter-spacing="2">Nº 20 · VIERNES</text>
+    <text x="54" y="120" class="m5" font-size="9" fill="#606C38" text-anchor="start" letter-spacing="2">Nº 21 · VIERNES</text>
     <rect x="54" y="130" width="150" height="5" rx="2.5" fill="#dfe3cf"/><rect x="54" y="142" width="120" height="5" rx="2.5" fill="#dfe3cf"/>
   </g>
   <path d="M21 128 L136 186 L251 128 L251 242 Q251 248 245 248 L27 248 Q21 248 21 242 Z" fill="#C5CEAB"/>
